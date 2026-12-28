@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/metatrail-io/.github/main/profile/metatrail-avatar.png" alt="Metatrail" width="96" align="right">
+
 # Metatrail
 
 **See what any website is built with.** Metatrail scans the web and keeps a record for each site: its
